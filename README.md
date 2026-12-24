@@ -1,4 +1,4 @@
-# Embedded Firmware Toolkit (Free)
+# Embedded Design Toolkit (Free)
 
 Three Claude Code skills for embedded engineers, by Bhura Malik.
 
@@ -14,8 +14,8 @@ Three Claude Code skills for embedded engineers, by Bhura Malik.
 
 **Linux / macOS:**
 ```bash
-git clone https://github.com/bhura112/embedded-firmware-toolkit-free.git
-cd embedded-firmware-toolkit-free
+git clone https://github.com/bhura112/embedded-design-toolkit-free.git
+cd embedded-design-toolkit-free
 bash install.sh
 ```
 
@@ -23,7 +23,7 @@ The installer only copies the three folders in `skills/` to `~/.claude/skills`, 
 
 ## Pro version
 
-A private Pro version adds a firmware analyzer with a single HTML report (MISRA, stack, complexity, memory, OWASP IoT), project support for STM32, Renesas, Microchip MPLAB X and `compile_commands.json` builds, register-lookup, Microchip and IoT MCP servers, CI templates, and PCB, functional-safety, IoT and hardware-test skills. It is not on sale yet; open an issue if you are interested.
+A private Pro version adds a firmware analyzer with a single HTML report (MISRA, stack, complexity, memory, OWASP IoT), project support for STM32, Renesas, Microchip MPLAB X and `compile_commands.json` builds, register-lookup, Microchip and IoT MCP servers, CI templates, a schematic, PCB and Gerber review with power, thermal and EMC pre-checks, and Zephyr, ThreadX, functional-safety, IoT and board bring-up skills. It is not on sale yet; open an issue if you are interested.
 
 ## Before you rely on it
 
